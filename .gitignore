@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+*.env.local
+
+# Generated audio files
+backend/audio/
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Learning & extra docs (keep locally, don't push)
+learning/
+docs/
+ARCHITECTURE.md
+API_REFERENCE.md
+PROJECT_FLOW.md
+INTERVIEW_GUIDE.md
